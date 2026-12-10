@@ -1985,3 +1985,35 @@ Independent local relocation groups establish conserved native instruction struc
 ## Foundational thread correspondence
 
 Original disk named CF entries MAX $1B39, MIN $1B4E, MOD $1B6F, / $1B7A, NAND $1B8A, NOR $1B97, MOVE $1BC8; duplicate entries at offsets +$3F400. Compared with explicit production source DW sequences in src/Gorf_Disassembly.asm. Original cells: MAX 0285 0499 0240 121A 02E1 0294 0074; MIN 0285 0490 0240 122F 02E1 0294 0074; MOD 03E8 0294 0074; / 03E8 02E1 0294 0074; NAND 04ED 04DD 0074; NOR 04FE 04DD 0074; MOVE 03F8 0619 0074. Source correspondence yields 0285 2DUP, 0499 <, 0490 >, 0240 0BRANCH, 02E1 SWAP, 0294 DROP, 0074 RETURN, 03E8 /MOD, 04ED AND, 04FE OR, 04DD COM, 03F8 2*, 0619 BMOVE. Branch targets 121A and 122F are inline operands, not vocabulary. Production source sequence equivalence for seven definitions; actual production numeric cells not freshly extracted in this pass, so no claim of byte-exact production token mapping. Duplicate contiguous run around MAX: 2045 bytes. Original media and executable source unchanged.
+
+## Verified production execution-cell mapping
+
+Fresh decompression of canonical gorf.zip first member gorf-a.bin, 4096 bytes, CRC32 5B348321 matched ZIP and previously verified MAME manifest. Seven contiguous CF definitions at $0410–$0452 inclusive (67 bytes). Explicit source sequences and original disk cells from preceding section establish 13 distinct host-to-production execution addresses. All 28 execution cells agree with one consistent per-word map; two inline branch cells separately resolve to entry+11 in both builds. No uniform relocation delta. Host dictionary XT inferred from successor links with physical minus $092A; not a CPU mapping for whole disk.
+
+| Word | Host XT | Production XT |
+|---|---|---|
+| 2DUP | $0285 | $00A9 |
+| < | $0499 | $01A8 |
+| > | $0490 | $01DA |
+| 0BRANCH | $0240 | $03EA |
+| SWAP | $02E1 | $00CE |
+| DROP | $0294 | $00B1 |
+| RETURN | $0074 | $0061 |
+| /MOD | $03E8 | $0335 |
+| AND | $04ED | $0215 |
+| OR | $04FE | $0220 |
+| COM | $04DD | $0120 |
+| 2* | $03F8 | $013B |
+| BMOVE | $0619 | $0236 |
+
+| Definition | Disk physical XT | Inferred host XT | Production XT | Production cells |
+|---|---|---|---|---|
+| MAX | $1B39 | $120F | $0410 | 00A9 01A8 03EA 041B 00CE 00B1 0061 |
+| MOVE | $1BC8 | $129E | $041F | 013B 0236 0061 |
+| MIN | $1B4E | $1224 | $0426 | 00A9 01DA 03EA 0431 00CE 00B1 0061 |
+| NAND | $1B8A | $1260 | $0435 | 0215 0120 0061 |
+| NOR | $1B97 | $126D | $043C | 0220 0120 0061 |
+| MOD | $1B6F | $1245 | $0443 | 0335 00B1 0061 |
+| / | $1B7A | $1250 | $044A | 0335 00CE 00B1 0061 |
+
+MAX branch $121A -> $041B; MIN branch $122F -> $0431. Both target the DROP cell at offset +11 from colon entry. Seven source-defined words reordered between host and production (host MAX MIN MOD / NAND NOR MOVE; production MAX MOVE MIN NAND NOR MOD /). Mapping describes identical logical thread structure, not necessarily identical native primitive implementations. No native execution or build performed.
