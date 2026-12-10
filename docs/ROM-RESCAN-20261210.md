@@ -747,3 +747,15 @@ Canonical merged archive `roms/original/gorf.zip`; archive SHA-1 `520bff4662f3bd
   }
 ]
 ```
+
+## Canonical standalone sets (supersedes merged archive location above)
+
+Original uploaded merged archive SHA-1 520bff4662f3bd229c0cff583a814a7c4cd4e80b, Git blob dac4a17e3a6c61df1d5416406cddd329aabeafac. Historical member scan above describes that input. Repacked by exact MAME 0.289 ROM_LOAD names and SHA-1 from https://github.com/mamedev/mame/blob/mame0289/src/mame/bally/astrocde.cpp; compressed payloads retained, all 42 output members independently decompressed and CRC/size/SHA-1 matched to driver. All 22 input members also match driver. Five incorrect duplicate archive paths removed from reconciled PR tree. Original payloads unchanged. MAME execution/verifyroms CLI not run.
+
+| Archive | Members | Bytes | Archive SHA-1 |
+|---|---:|---:|---|
+| gorf.zip | 8 | 24300 | b4de1fc5c0908015f5bba643886bb597496185a4 |
+| gorfpgm1.zip | 8 | 24019 | e94aeab9e96b6c92c4025bfc2e47d175b1b1c6cf |
+| gorfpgm1f.zip | 9 | 25501 | e055856513488ec0b6ecb9152d17e4d4c9e5f73b |
+| gorfpgm1g.zip | 9 | 25555 | a3aa835dcf6d65d39ac922e4f46de0090f62bc4e |
+| gorfirec.zip | 8 | 23900 | 804e2a064d6a68efa3df69818f8198d0dc90006a |
