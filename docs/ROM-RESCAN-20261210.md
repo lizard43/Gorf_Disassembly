@@ -759,3 +759,1207 @@ Original uploaded merged archive SHA-1 520bff4662f3bd229c0cff583a814a7c4cd4e80b,
 | gorfpgm1f.zip | 9 | 25501 | e055856513488ec0b6ecb9152d17e4d4c9e5f73b |
 | gorfpgm1g.zip | 9 | 25555 | a3aa835dcf6d65d39ac922e4f46de0090f62bc4e |
 | gorfirec.zip | 8 | 23900 | 804e2a064d6a68efa3df69818f8198d0dc90006a |
+
+## Original development disk exact-match sweep
+
+All 22 merged input members CRC-verified again. Original WB research/gorf-recovery/gorf-original.dnaimg 316416 bytes. Indexed every 16-byte disk window with >=5 distinct values; every ROM offset tested; extend all matching seeds rightward, omit left-extendable duplicates. Coverage is union of matching ROM bytes, not proof of active execution or residue. Offsets hex, block one-based physical 1024-byte grouping. Results:
+```json
+[
+  {
+    "name": "gorf-a.bin",
+    "covered": 1264,
+    "matches": 32,
+    "top": [
+      {
+        "rom": "76a",
+        "disk": "42a3e",
+        "len": 468,
+        "block": 267
+      },
+      {
+        "rom": "ae8",
+        "disk": "48128",
+        "len": 64,
+        "block": 289
+      },
+      {
+        "rom": "720",
+        "disk": "429d2",
+        "len": 54,
+        "block": 267
+      },
+      {
+        "rom": "6d3",
+        "disk": "4296a",
+        "len": 48,
+        "block": 267
+      },
+      {
+        "rom": "51c",
+        "disk": "42513",
+        "len": 40,
+        "block": 266
+      },
+      {
+        "rom": "e8e",
+        "disk": "4875f",
+        "len": 39,
+        "block": 290
+      },
+      {
+        "rom": "5c2",
+        "disk": "42740",
+        "len": 34,
+        "block": 266
+      },
+      {
+        "rom": "bf1",
+        "disk": "4831b",
+        "len": 34,
+        "block": 289
+      },
+      {
+        "rom": "ca5",
+        "disk": "48488",
+        "len": 31,
+        "block": 290
+      },
+      {
+        "rom": "9e2",
+        "disk": "42d30",
+        "len": 26,
+        "block": 268
+      },
+      {
+        "rom": "244",
+        "disk": "e23",
+        "len": 25,
+        "block": 4
+      },
+      {
+        "rom": "93e",
+        "disk": "42c22",
+        "len": 25,
+        "block": 268
+      }
+    ]
+  },
+  {
+    "name": "gorf-b.bin",
+    "covered": 955,
+    "matches": 35,
+    "top": [
+      {
+        "rom": "cb5",
+        "disk": "49ec1",
+        "len": 71,
+        "block": 296
+      },
+      {
+        "rom": "de7",
+        "disk": "42f17",
+        "len": 59,
+        "block": 268
+      },
+      {
+        "rom": "db3",
+        "disk": "42ee3",
+        "len": 50,
+        "block": 268
+      },
+      {
+        "rom": "20a",
+        "disk": "48d7c",
+        "len": 36,
+        "block": 292
+      },
+      {
+        "rom": "b94",
+        "disk": "49ca7",
+        "len": 36,
+        "block": 296
+      },
+      {
+        "rom": "63b",
+        "disk": "49465",
+        "len": 34,
+        "block": 294
+      },
+      {
+        "rom": "2db",
+        "disk": "48f17",
+        "len": 33,
+        "block": 292
+      },
+      {
+        "rom": "1a8",
+        "disk": "48cd4",
+        "len": 31,
+        "block": 292
+      },
+      {
+        "rom": "1d7",
+        "disk": "48d1f",
+        "len": 31,
+        "block": 292
+      },
+      {
+        "rom": "c7d",
+        "disk": "49e56",
+        "len": 30,
+        "block": 296
+      },
+      {
+        "rom": "18c",
+        "disk": "48cac",
+        "len": 28,
+        "block": 292
+      },
+      {
+        "rom": "2b2",
+        "disk": "48ed4",
+        "len": 28,
+        "block": 292
+      }
+    ]
+  },
+  {
+    "name": "gorf-c.bin",
+    "covered": 1886,
+    "matches": 46,
+    "top": [
+      {
+        "rom": "409",
+        "disk": "437c5",
+        "len": 140,
+        "block": 270
+      },
+      {
+        "rom": "505",
+        "disk": "438dd",
+        "len": 117,
+        "block": 271
+      },
+      {
+        "rom": "57a",
+        "disk": "43960",
+        "len": 117,
+        "block": 271
+      },
+      {
+        "rom": "495",
+        "disk": "4385f",
+        "len": 112,
+        "block": 271
+      },
+      {
+        "rom": "14b",
+        "disk": "43400",
+        "len": 81,
+        "block": 270
+      },
+      {
+        "rom": "281",
+        "disk": "435a9",
+        "len": 77,
+        "block": 270
+      },
+      {
+        "rom": "2ce",
+        "disk": "43603",
+        "len": 77,
+        "block": 270
+      },
+      {
+        "rom": "3bb",
+        "disk": "4374d",
+        "len": 70,
+        "block": 270
+      },
+      {
+        "rom": "71e",
+        "disk": "43bb5",
+        "len": 58,
+        "block": 271
+      },
+      {
+        "rom": "758",
+        "disk": "43bff",
+        "len": 58,
+        "block": 271
+      },
+      {
+        "rom": "228",
+        "disk": "43534",
+        "len": 54,
+        "block": 270
+      },
+      {
+        "rom": "b53",
+        "disk": "4a964",
+        "len": 53,
+        "block": 299
+      }
+    ]
+  },
+  {
+    "name": "gorf-d.bin",
+    "covered": 1358,
+    "matches": 54,
+    "top": [
+      {
+        "rom": "d46",
+        "disk": "4c800",
+        "len": 471,
+        "block": 307
+      },
+      {
+        "rom": "d7b",
+        "disk": "4cc00",
+        "len": 418,
+        "block": 308
+      },
+      {
+        "rom": "ea0",
+        "disk": "4c400",
+        "len": 179,
+        "block": 306
+      },
+      {
+        "rom": "959",
+        "disk": "4bce7",
+        "len": 77,
+        "block": 304
+      },
+      {
+        "rom": "b5d",
+        "disk": "4bfa6",
+        "len": 67,
+        "block": 304
+      },
+      {
+        "rom": "b02",
+        "disk": "4bf2b",
+        "len": 65,
+        "block": 304
+      },
+      {
+        "rom": "8dc",
+        "disk": "4bc53",
+        "len": 48,
+        "block": 304
+      },
+      {
+        "rom": "ac5",
+        "disk": "4bed1",
+        "len": 41,
+        "block": 304
+      },
+      {
+        "rom": "a18",
+        "disk": "4bdf9",
+        "len": 38,
+        "block": 304
+      },
+      {
+        "rom": "762",
+        "disk": "4ba4a",
+        "len": 34,
+        "block": 303
+      },
+      {
+        "rom": "9c8",
+        "disk": "4bd9b",
+        "len": 34,
+        "block": 304
+      },
+      {
+        "rom": "793",
+        "disk": "4ba7b",
+        "len": 33,
+        "block": 303
+      }
+    ]
+  },
+  {
+    "name": "gorf-e.bin",
+    "covered": 109,
+    "matches": 8,
+    "top": [
+      {
+        "rom": "ba0",
+        "disk": "4cf12",
+        "len": 32,
+        "block": 308
+      },
+      {
+        "rom": "ba3",
+        "disk": "4cb15",
+        "len": 29,
+        "block": 307
+      },
+      {
+        "rom": "c33",
+        "disk": "49ed9",
+        "len": 24,
+        "block": 296
+      },
+      {
+        "rom": "bfa",
+        "disk": "49ec1",
+        "len": 20,
+        "block": 296
+      },
+      {
+        "rom": "4a5",
+        "disk": "4bc11",
+        "len": 16,
+        "block": 304
+      },
+      {
+        "rom": "bcc",
+        "disk": "4cb9e",
+        "len": 16,
+        "block": 307
+      },
+      {
+        "rom": "bcc",
+        "disk": "4cf9e",
+        "len": 16,
+        "block": 308
+      },
+      {
+        "rom": "bcd",
+        "disk": "4bc11",
+        "len": 16,
+        "block": 304
+      }
+    ]
+  },
+  {
+    "name": "gorf-f.bin",
+    "covered": 76,
+    "matches": 4,
+    "top": [
+      {
+        "rom": "87a",
+        "disk": "4beaa",
+        "len": 23,
+        "block": 304
+      },
+      {
+        "rom": "847",
+        "disk": "4be79",
+        "len": 19,
+        "block": 304
+      },
+      {
+        "rom": "7d9",
+        "disk": "4bcd3",
+        "len": 18,
+        "block": 304
+      },
+      {
+        "rom": "b60",
+        "disk": "4bc11",
+        "len": 16,
+        "block": 304
+      }
+    ]
+  },
+  {
+    "name": "gorf-g.bin",
+    "covered": 34,
+    "matches": 6,
+    "top": [
+      {
+        "rom": "c",
+        "disk": "4cb9e",
+        "len": 16,
+        "block": 307
+      },
+      {
+        "rom": "c",
+        "disk": "4cf9e",
+        "len": 16,
+        "block": 308
+      },
+      {
+        "rom": "d",
+        "disk": "4bc11",
+        "len": 16,
+        "block": 304
+      },
+      {
+        "rom": "cbe",
+        "disk": "4cb9e",
+        "len": 16,
+        "block": 307
+      },
+      {
+        "rom": "cbe",
+        "disk": "4cf9e",
+        "len": 16,
+        "block": 308
+      },
+      {
+        "rom": "cbf",
+        "disk": "4bc11",
+        "len": 16,
+        "block": 304
+      }
+    ]
+  },
+  {
+    "name": "gorf-h.bin",
+    "covered": 161,
+    "matches": 6,
+    "top": [
+      {
+        "rom": "426",
+        "disk": "4c7c2",
+        "len": 35,
+        "block": 306
+      },
+      {
+        "rom": "405",
+        "disk": "4c794",
+        "len": 33,
+        "block": 306
+      },
+      {
+        "rom": "3d4",
+        "disk": "4c742",
+        "len": 27,
+        "block": 306
+      },
+      {
+        "rom": "3be",
+        "disk": "4c71d",
+        "len": 22,
+        "block": 306
+      },
+      {
+        "rom": "3ef",
+        "disk": "4c76d",
+        "len": 22,
+        "block": 306
+      },
+      {
+        "rom": "a48",
+        "disk": "42c25",
+        "len": 22,
+        "block": 268
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/a.bin",
+    "covered": 1171,
+    "matches": 29,
+    "top": [
+      {
+        "rom": "770",
+        "disk": "42a3e",
+        "len": 456,
+        "block": 267
+      },
+      {
+        "rom": "afa",
+        "disk": "48128",
+        "len": 64,
+        "block": 289
+      },
+      {
+        "rom": "726",
+        "disk": "429d2",
+        "len": 54,
+        "block": 267
+      },
+      {
+        "rom": "6d9",
+        "disk": "4296a",
+        "len": 48,
+        "block": 267
+      },
+      {
+        "rom": "ea0",
+        "disk": "4875f",
+        "len": 39,
+        "block": 290
+      },
+      {
+        "rom": "5c6",
+        "disk": "42740",
+        "len": 34,
+        "block": 266
+      },
+      {
+        "rom": "c03",
+        "disk": "4831b",
+        "len": 34,
+        "block": 289
+      },
+      {
+        "rom": "cb7",
+        "disk": "48488",
+        "len": 31,
+        "block": 290
+      },
+      {
+        "rom": "9e0",
+        "disk": "42d30",
+        "len": 26,
+        "block": 268
+      },
+      {
+        "rom": "244",
+        "disk": "e23",
+        "len": 25,
+        "block": 4
+      },
+      {
+        "rom": "a33",
+        "disk": "42db6",
+        "len": 24,
+        "block": 268
+      },
+      {
+        "rom": "d8b",
+        "disk": "4864a",
+        "len": 24,
+        "block": 290
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/b.bin",
+    "covered": 592,
+    "matches": 21,
+    "top": [
+      {
+        "rom": "cc4",
+        "disk": "49ec1",
+        "len": 71,
+        "block": 296
+      },
+      {
+        "rom": "df8",
+        "disk": "42f17",
+        "len": 59,
+        "block": 268
+      },
+      {
+        "rom": "dc4",
+        "disk": "42ee3",
+        "len": 50,
+        "block": 268
+      },
+      {
+        "rom": "ba1",
+        "disk": "49ca7",
+        "len": 36,
+        "block": 296
+      },
+      {
+        "rom": "64e",
+        "disk": "49465",
+        "len": 34,
+        "block": 294
+      },
+      {
+        "rom": "c8c",
+        "disk": "49e56",
+        "len": 30,
+        "block": 296
+      },
+      {
+        "rom": "632",
+        "disk": "4943c",
+        "len": 28,
+        "block": 294
+      },
+      {
+        "rom": "fbb",
+        "disk": "4bccc",
+        "len": 25,
+        "block": 304
+      },
+      {
+        "rom": "acc",
+        "disk": "49b16",
+        "len": 24,
+        "block": 295
+      },
+      {
+        "rom": "cac",
+        "disk": "49e76",
+        "len": 24,
+        "block": 296
+      },
+      {
+        "rom": "bc5",
+        "disk": "49cd9",
+        "len": 23,
+        "block": 296
+      },
+      {
+        "rom": "367",
+        "disk": "48fdd",
+        "len": 22,
+        "block": 292
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/c.bin",
+    "covered": 1819,
+    "matches": 43,
+    "top": [
+      {
+        "rom": "41a",
+        "disk": "437c5",
+        "len": 140,
+        "block": 270
+      },
+      {
+        "rom": "516",
+        "disk": "438dd",
+        "len": 117,
+        "block": 271
+      },
+      {
+        "rom": "58b",
+        "disk": "43960",
+        "len": 117,
+        "block": 271
+      },
+      {
+        "rom": "4a6",
+        "disk": "4385f",
+        "len": 112,
+        "block": 271
+      },
+      {
+        "rom": "15c",
+        "disk": "43400",
+        "len": 81,
+        "block": 270
+      },
+      {
+        "rom": "292",
+        "disk": "435a9",
+        "len": 77,
+        "block": 270
+      },
+      {
+        "rom": "2df",
+        "disk": "43603",
+        "len": 77,
+        "block": 270
+      },
+      {
+        "rom": "3cc",
+        "disk": "4374d",
+        "len": 70,
+        "block": 270
+      },
+      {
+        "rom": "72f",
+        "disk": "43bb5",
+        "len": 58,
+        "block": 271
+      },
+      {
+        "rom": "769",
+        "disk": "43bff",
+        "len": 58,
+        "block": 271
+      },
+      {
+        "rom": "239",
+        "disk": "43534",
+        "len": 54,
+        "block": 270
+      },
+      {
+        "rom": "b94",
+        "disk": "4a964",
+        "len": 53,
+        "block": 299
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/d.bin",
+    "covered": 777,
+    "matches": 37,
+    "top": [
+      {
+        "rom": "9b9",
+        "disk": "4bce7",
+        "len": 77,
+        "block": 304
+      },
+      {
+        "rom": "bbe",
+        "disk": "4bfa6",
+        "len": 67,
+        "block": 304
+      },
+      {
+        "rom": "b56",
+        "disk": "4bf2b",
+        "len": 65,
+        "block": 304
+      },
+      {
+        "rom": "93c",
+        "disk": "4bc53",
+        "len": 48,
+        "block": 304
+      },
+      {
+        "rom": "b2a",
+        "disk": "4bed1",
+        "len": 41,
+        "block": 304
+      },
+      {
+        "rom": "a7a",
+        "disk": "4bdf9",
+        "len": 38,
+        "block": 304
+      },
+      {
+        "rom": "7c2",
+        "disk": "4ba4a",
+        "len": 34,
+        "block": 303
+      },
+      {
+        "rom": "a28",
+        "disk": "4bd9b",
+        "len": 34,
+        "block": 304
+      },
+      {
+        "rom": "7f3",
+        "disk": "4ba7b",
+        "len": 33,
+        "block": 303
+      },
+      {
+        "rom": "6fc",
+        "disk": "4b8f2",
+        "len": 27,
+        "block": 303
+      },
+      {
+        "rom": "99e",
+        "disk": "4bccc",
+        "len": 25,
+        "block": 304
+      },
+      {
+        "rom": "f87",
+        "disk": "4c528",
+        "len": 24,
+        "block": 306
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/e.bin",
+    "covered": 108,
+    "matches": 8,
+    "top": [
+      {
+        "rom": "bb6",
+        "disk": "4cf12",
+        "len": 32,
+        "block": 308
+      },
+      {
+        "rom": "bb9",
+        "disk": "4cb15",
+        "len": 29,
+        "block": 307
+      },
+      {
+        "rom": "c49",
+        "disk": "49ed9",
+        "len": 23,
+        "block": 296
+      },
+      {
+        "rom": "c10",
+        "disk": "49ec1",
+        "len": 20,
+        "block": 296
+      },
+      {
+        "rom": "be2",
+        "disk": "4cb9e",
+        "len": 17,
+        "block": 307
+      },
+      {
+        "rom": "be2",
+        "disk": "4cf9e",
+        "len": 17,
+        "block": 308
+      },
+      {
+        "rom": "4a5",
+        "disk": "4cb9f",
+        "len": 16,
+        "block": 307
+      },
+      {
+        "rom": "4a5",
+        "disk": "4cf9f",
+        "len": 16,
+        "block": 308
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/f.bin",
+    "covered": 93,
+    "matches": 7,
+    "top": [
+      {
+        "rom": "852",
+        "disk": "4beaa",
+        "len": 23,
+        "block": 304
+      },
+      {
+        "rom": "81f",
+        "disk": "4be79",
+        "len": 19,
+        "block": 304
+      },
+      {
+        "rom": "7b1",
+        "disk": "4bcd3",
+        "len": 18,
+        "block": 304
+      },
+      {
+        "rom": "f91",
+        "disk": "4cb9e",
+        "len": 17,
+        "block": 307
+      },
+      {
+        "rom": "f91",
+        "disk": "4cf9e",
+        "len": 17,
+        "block": 308
+      },
+      {
+        "rom": "af8",
+        "disk": "4cb9f",
+        "len": 16,
+        "block": 307
+      },
+      {
+        "rom": "af8",
+        "disk": "4cf9f",
+        "len": 16,
+        "block": 308
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/g.bin",
+    "covered": 17,
+    "matches": 2,
+    "top": [
+      {
+        "rom": "c13",
+        "disk": "4cb9e",
+        "len": 17,
+        "block": 307
+      },
+      {
+        "rom": "c13",
+        "disk": "4cf9e",
+        "len": 17,
+        "block": 308
+      }
+    ]
+  },
+  {
+    "name": "gorfirec/h.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": []
+  },
+  {
+    "name": "gorfpgm1/873b.x2",
+    "covered": 913,
+    "matches": 33,
+    "top": [
+      {
+        "rom": "cc4",
+        "disk": "49ec1",
+        "len": 71,
+        "block": 296
+      },
+      {
+        "rom": "df8",
+        "disk": "42f17",
+        "len": 59,
+        "block": 268
+      },
+      {
+        "rom": "dc4",
+        "disk": "42ee3",
+        "len": 50,
+        "block": 268
+      },
+      {
+        "rom": "21d",
+        "disk": "48d7c",
+        "len": 36,
+        "block": 292
+      },
+      {
+        "rom": "ba1",
+        "disk": "49ca7",
+        "len": 36,
+        "block": 296
+      },
+      {
+        "rom": "64e",
+        "disk": "49465",
+        "len": 34,
+        "block": 294
+      },
+      {
+        "rom": "2ee",
+        "disk": "48f17",
+        "len": 33,
+        "block": 292
+      },
+      {
+        "rom": "1bb",
+        "disk": "48cd4",
+        "len": 31,
+        "block": 292
+      },
+      {
+        "rom": "1ea",
+        "disk": "48d1f",
+        "len": 31,
+        "block": 292
+      },
+      {
+        "rom": "c8c",
+        "disk": "49e56",
+        "len": 30,
+        "block": 296
+      },
+      {
+        "rom": "19f",
+        "disk": "48cac",
+        "len": 28,
+        "block": 292
+      },
+      {
+        "rom": "2c5",
+        "disk": "48ed4",
+        "len": 28,
+        "block": 292
+      }
+    ]
+  },
+  {
+    "name": "gorfpgm1/873d.x4",
+    "covered": 1279,
+    "matches": 54,
+    "top": [
+      {
+        "rom": "d4d",
+        "disk": "4c800",
+        "len": 471,
+        "block": 307
+      },
+      {
+        "rom": "d82",
+        "disk": "4cc00",
+        "len": 418,
+        "block": 308
+      },
+      {
+        "rom": "ea7",
+        "disk": "4c400",
+        "len": 125,
+        "block": 306
+      },
+      {
+        "rom": "9b9",
+        "disk": "4bce7",
+        "len": 77,
+        "block": 304
+      },
+      {
+        "rom": "bbe",
+        "disk": "4bfa6",
+        "len": 67,
+        "block": 304
+      },
+      {
+        "rom": "b56",
+        "disk": "4bf2b",
+        "len": 65,
+        "block": 304
+      },
+      {
+        "rom": "93c",
+        "disk": "4bc53",
+        "len": 48,
+        "block": 304
+      },
+      {
+        "rom": "b2a",
+        "disk": "4bed1",
+        "len": 41,
+        "block": 304
+      },
+      {
+        "rom": "a7a",
+        "disk": "4bdf9",
+        "len": 38,
+        "block": 304
+      },
+      {
+        "rom": "7c2",
+        "disk": "4ba4a",
+        "len": 34,
+        "block": 303
+      },
+      {
+        "rom": "a28",
+        "disk": "4bd9b",
+        "len": 34,
+        "block": 304
+      },
+      {
+        "rom": "7f3",
+        "disk": "4ba7b",
+        "len": 33,
+        "block": 303
+      }
+    ]
+  },
+  {
+    "name": "gorfpgm1/873g.x7",
+    "covered": 17,
+    "matches": 2,
+    "top": [
+      {
+        "rom": "c13",
+        "disk": "4cb9e",
+        "len": 17,
+        "block": 307
+      },
+      {
+        "rom": "c13",
+        "disk": "4cf9e",
+        "len": 17,
+        "block": 308
+      }
+    ]
+  },
+  {
+    "name": "gorfpgm1/873h.x8",
+    "covered": 139,
+    "matches": 5,
+    "top": [
+      {
+        "rom": "394",
+        "disk": "4c7c2",
+        "len": 35,
+        "block": 306
+      },
+      {
+        "rom": "373",
+        "disk": "4c794",
+        "len": 33,
+        "block": 306
+      },
+      {
+        "rom": "342",
+        "disk": "4c742",
+        "len": 27,
+        "block": 306
+      },
+      {
+        "rom": "32c",
+        "disk": "4c71d",
+        "len": 22,
+        "block": 306
+      },
+      {
+        "rom": "35d",
+        "disk": "4c76d",
+        "len": 22,
+        "block": 306
+      }
+    ]
+  },
+  {
+    "name": "gorfpgm1f/french_gorf.x11",
+    "covered": 0,
+    "matches": 0,
+    "top": []
+  },
+  {
+    "name": "gorfpgm1g/german.x11",
+    "covered": 45,
+    "matches": 6,
+    "top": [
+      {
+        "rom": "207",
+        "disk": "4c401",
+        "len": 24,
+        "block": 306
+      },
+      {
+        "rom": "207",
+        "disk": "4c95b",
+        "len": 24,
+        "block": 307
+      },
+      {
+        "rom": "207",
+        "disk": "4cd26",
+        "len": 24,
+        "block": 308
+      },
+      {
+        "rom": "22f",
+        "disk": "4c426",
+        "len": 21,
+        "block": 306
+      },
+      {
+        "rom": "22f",
+        "disk": "4c980",
+        "len": 21,
+        "block": 307
+      },
+      {
+        "rom": "22f",
+        "disk": "4cd4b",
+        "len": 21,
+        "block": 308
+      }
+    ]
+  }
+]
+```
