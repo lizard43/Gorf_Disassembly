@@ -1963,3 +1963,7 @@ All 22 merged input members CRC-verified again. Original WB research/gorf-recove
   }
 ]
 ```
+
+## Interpretation of strongest anchors
+
+Program 2 unique covered bytes A–H: 1264,955,1886,1358,109,76,34,161; sum 5843/32768 (17.83%). CHRTBL at CPU $076A, disk $42A3E, 468 bytes = 39 twelve-byte glyphs; parsed 39 source DB rows and compared 468/468 equal. Native sine lookup table at CPU $0AE8 disk $48128 length 64 matches source block 75. FBEXP3 prior Space Zap provenance disk $437C5 length 140 now Program 2 CPU $2409 and Program 1 CPU $241A. Correl candidate native sequence disk $42740 length 34 at $05C2 (P2), $05C6 (P1). DO native loop frame disk $0E23 25 bytes at $0244 in both. Disk blocks 306–308 include overlapping production text records; 471 bytes at disk $4C800 and 418 at $4CC00 are not independent ROM coverage. Disk $4C400 (179 bytes, P2 $3EA0) explicitly contains 1981 MIDWAY MFG CO. ALL RIGHTS RESERVED. Important chronology correction: 1979 describes host/system lineage, not an independently established date for every disk byte; original disk contains later title data. Exact matches establish shared original code/data, not necessarily residual unused development memory or direction of copying. No source or original media changes.
