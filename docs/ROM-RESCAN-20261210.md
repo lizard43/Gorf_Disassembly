@@ -1967,3 +1967,17 @@ All 22 merged input members CRC-verified again. Original WB research/gorf-recove
 ## Interpretation of strongest anchors
 
 Program 2 unique covered bytes A–H: 1264,955,1886,1358,109,76,34,161; sum 5843/32768 (17.83%). CHRTBL at CPU $076A, disk $42A3E, 468 bytes = 39 twelve-byte glyphs; parsed 39 source DB rows and compared 468/468 equal. Native sine lookup table at CPU $0AE8 disk $48128 length 64 matches source block 75. FBEXP3 prior Space Zap provenance disk $437C5 length 140 now Program 2 CPU $2409 and Program 1 CPU $241A. Correl candidate native sequence disk $42740 length 34 at $05C2 (P2), $05C6 (P1). DO native loop frame disk $0E23 25 bytes at $0244 in both. Disk blocks 306–308 include overlapping production text records; 471 bytes at disk $4C800 and 418 at $4CC00 are not independent ROM coverage. Disk $4C400 (179 bytes, P2 $3EA0) explicitly contains 1981 MIDWAY MFG CO. ALL RIGHTS RESERVED. Important chronology correction: 1979 describes host/system lineage, not an independently established date for every disk byte; original disk contains later title data. Exact matches establish shared original code/data, not necessarily residual unused development memory or direction of copying. No source or original media changes.
+
+## Relocation-aware anchored comparison — Program 2
+
+Fresh CRC-verified standalone gorf.zip (8 chips) and original 316416-byte disk. Group exact >=16-byte anchors with >=5 distinct seed bytes by common disk-minus-ROM displacement. Join anchors separated by <=32 bytes; retain >=64-byte spans with >=70% exact bytes and at least two anchors. Inspect differing operands in situ; not a general Z80 decoder or proof all spans executable. Seven clusters: A $0E6A disk $4873B 75 bytes/69 equal; B CPU $1DB3 disk $42EE3 111/109; C CPU $2B53 disk $4A964 100/99; D CPU $393E disk $4BCCC 138/130; D $3813 disk $4BB63 119/108; D $3762 disk $4BA4A 82/76; D $3A7D disk $4BE79 72/64. Total 697 bytes, 645 equal, 52 changed (nonoverlapping ROM spans), 92.54% identity. These are anchored spans, not additional exact bytes; do not add whole spans to prior 5843-byte exact union.
+
+- A: JP M,$8F57 -> $0E86; JP $8F63 -> $0E92; JP P,$8F63 -> $0E92; all destination delta -$80D1. Disk native branch target $8F63 maps to production $0E92, inside the matched routine. Candidate original compiled address at disk $4873B is $8F3B only if local layout verified; no global disk base inferred.
+- B: JP C,$31F5 -> $1DEF (delta -$1406).
+- C: single byte F0 -> D0 at CPU $2B88, not yet classified.
+- D $393E: CALL $33E9 -> $1F3E, CALL $344C -> $1F74, LD HL,$C491 -> $390C, CALL $342C -> $1F63. Different deltas imply independently placed dependencies, not uniform global relocation.
+- D $3813: JP NC,$C3E9 -> $3899; JP Z,$C3DC -> $388C; JP NZ,$C3C5 -> $3875; JP $C3D9 -> $3889; all -$8B50. Other changes FD -> DD twice and F0 -> D0 once; validate instruction boundaries before calling index-register/field changes.
+- D $3762: JP $C29B -> $37B3 and JP Z,$C292 -> $37AA both -$8AE8; FD -> DD, FC -> DC remain candidate operand changes.
+- D $3A7D: JP P,$C68F -> $3A93, JP Z,$C69A -> $3A9E, JP C,$C6AC -> $3AB0 all -$8BFC; CALL $C659 -> $3A6C delta -$8BED.
+
+Independent local relocation groups establish conserved native instruction structure and changed placement. No globally uniform address transform; no claim of newly found unused host dictionary. Headerless threaded bodies remain a separate next step. No ROM/source/build modifications.
