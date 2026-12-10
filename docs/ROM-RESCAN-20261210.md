@@ -1981,3 +1981,7 @@ Fresh CRC-verified standalone gorf.zip (8 chips) and original 316416-byte disk. 
 - D $3A7D: JP P,$C68F -> $3A93, JP Z,$C69A -> $3A9E, JP C,$C6AC -> $3AB0 all -$8BFC; CALL $C659 -> $3A6C delta -$8BED.
 
 Independent local relocation groups establish conserved native instruction structure and changed placement. No globally uniform address transform; no claim of newly found unused host dictionary. Headerless threaded bodies remain a separate next step. No ROM/source/build modifications.
+
+## Foundational thread correspondence
+
+Original disk named CF entries MAX $1B39, MIN $1B4E, MOD $1B6F, / $1B7A, NAND $1B8A, NOR $1B97, MOVE $1BC8; duplicate entries at offsets +$3F400. Compared with explicit production source DW sequences in src/Gorf_Disassembly.asm. Original cells: MAX 0285 0499 0240 121A 02E1 0294 0074; MIN 0285 0490 0240 122F 02E1 0294 0074; MOD 03E8 0294 0074; / 03E8 02E1 0294 0074; NAND 04ED 04DD 0074; NOR 04FE 04DD 0074; MOVE 03F8 0619 0074. Source correspondence yields 0285 2DUP, 0499 <, 0490 >, 0240 0BRANCH, 02E1 SWAP, 0294 DROP, 0074 RETURN, 03E8 /MOD, 04ED AND, 04FE OR, 04DD COM, 03F8 2*, 0619 BMOVE. Branch targets 121A and 122F are inline operands, not vocabulary. Production source sequence equivalence for seven definitions; actual production numeric cells not freshly extracted in this pass, so no claim of byte-exact production token mapping. Duplicate contiguous run around MAX: 2045 bytes. Original media and executable source unchanged.
