@@ -38,3 +38,7 @@ Space Zap PR #3 (https://github.com/lizard43/Space_Zap_Disassembly/pull/3) ident
 ## Resume
 
 Verify all supplied sets against MAME hashes, scan plain and high-bit text, editor screens, compiler signatures, dictionary headers and isolated threads, exact archive correlations and shared assets. Compare metadata and unmapped/unreferenced regions across revisions. Separate original archival evidence from modern WB reconstructions. No executable or build modifications in this checkpoint.
+
+## Original ROM rescan — completed 2026-12-10
+
+Missing-ROM status above is superseded. Five standalone MAME 0.289 sets in roms/original: gorf, gorfpgm1, gorfpgm1f, gorfpgm1g, gorfirec. 42 output members validated by decompression, CRC32, SHA-1, size and exact manifest names; 22 input members scanned for printable strings, screen markers, fill and unrestricted-opcode dictionary chains. Longest weak chain four; no qualified additional named dictionary. Program 1 and 2 all eight devices sum FF; Spanish B/D/G/H sums 13/BE/39/FC. Original H trailers confirm 10 10 80 and 02 24 81 4A 46 FF; French/German X11 12 15 80. See ROM-RESCAN-20261210.md for hashes and observations. Disk-to-ROM exact correlations, high-bit text and headerless threaded analysis remain pending; no native build or MAME execution.
