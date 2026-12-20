@@ -372,6 +372,8 @@ state, selectors, and X11 interface.
 
 ## Service diagnostics
 
+See [original diagnostics and Midway service equipment](docs/diagnostics/README.md) for the source trace, kit information and qualification plan.
+
 The source contains the cabinet service paths and a RAM diagnostic that tests
 the complete `$D000-$DFFF` device, including the write-protected subrange.
 Priority 7 traces the ROM checks, video and pattern-board tests, input display,
