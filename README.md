@@ -1,5 +1,7 @@
 # Gorf
 
+[DNA Design Reference](docs/dna-design-reference.md) — reusable software and hardware techniques.
+
 This project reconstructs the Z80 and TERSE source for **Gorf Program 2**,
 developed at Dave Nutting Associates (DNA) and released by Bally Midway in
 1981. It builds the eight 4 KB CPU ROMs byte for byte and packages them for
@@ -371,6 +373,8 @@ See [`docs/SPEECH_MAP.md`](docs/SPEECH_MAP.md) for the record inventory, queue
 state, selectors, and X11 interface.
 
 ## Service diagnostics
+
+See [original diagnostics and Midway service equipment](docs/diagnostics/README.md) for the source trace, kit information and qualification plan.
 
 The source contains the cabinet service paths and a RAM diagnostic that tests
 the complete `$D000-$DFFF` device, including the write-protected subrange.
